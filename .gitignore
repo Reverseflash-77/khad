@@ -3,6 +3,12 @@ __pycache__/
 *.pyc
 .venv/
 
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
 # Environment variables
 .env
 
